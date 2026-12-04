@@ -124,7 +124,7 @@ export const AboutModal: React.FC = () => {
                             GitHub Repository
                         </a>
                         <a
-                            href="https://keedavault.zwq.me"
+                            href="https://keedavault.envo.cc"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center justify-center w-full py-2 px-4 text-xs font-medium border rounded-lg transition-colors group"
